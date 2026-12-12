@@ -382,7 +382,7 @@
         "95"
     ],
     "overhang_fan_threshold": [
-        "10%"
+        "25%"
     ],
     "overhang_threshold_participating_cooling": [
         "95%"
